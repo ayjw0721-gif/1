@@ -3019,9 +3019,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         function closeMsgBox() {
             document.getElementById('msgbox-modal').classList.add('hidden');
         }
-
-        function copyFullGameCode() {
-            try {
                 const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
                 const textarea = document.createElement('textarea');
                 textarea.value = fullHtml;
