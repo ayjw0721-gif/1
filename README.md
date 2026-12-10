@@ -1061,9 +1061,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <button onclick="openSavePasswordModal()" class="bg-emerald-700 hover:bg-emerald-600 text-white px-2.5 py-1.5 rounded-lg shadow transition flex items-center space-x-1 shrink-0" title="비밀번호로 진행 상황 저장">
                 <span>💾</span><span class="hidden sm:inline">비밀번호 저장</span>
             </button>
-            <button onclick="copyFullGameCode()" class="bg-sky-700 hover:bg-sky-600 text-white px-2.5 py-1.5 rounded-lg shadow transition flex items-center space-x-1 shrink-0 font-bold" title="전체 HTML 코드 복사">
-                <span>📋</span><span class="hidden sm:inline">코드 복사</span>
-            </button>
             <button onclick="resetNewGame()" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 hover:text-white px-2.5 py-1.5 rounded-lg shadow transition flex items-center space-x-1 shrink-0" title="새 게임 초기화">
                 <span>🔄</span>
             </button>
